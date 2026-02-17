@@ -1,4 +1,4 @@
-# 🤖 e-Yantra Swarm Bot 2025 | HB_4196
+# 🤖 e-Yantra Swarm Bot 2025 
 
 [![Competition](https://img.shields.io/badge/e--Yantra-2025-blue.svg)](https://www.e-yantra.org/)
 [![IIT Bombay](https://img.shields.io/badge/IIT-Bombay-orange.svg)](https://www.iitb.ac.in/)
@@ -6,7 +6,7 @@
 [![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E.svg)](https://docs.ros.org/en/humble/)
 
 > **Official submission for e-Yantra Robotics Competition 2024-25 (eYRC 2024-25)**  
-> **Theme:** Holonomic Swarm Robotics | **Team ID:** HB_4196
+> **Theme:** Holonomic Swarm Robotics | 
 
 <div align="center">
   
@@ -43,7 +43,7 @@
 
 ## 🎯 Overview
 
-This repository contains the complete source code and documentation for Team HB_4196's submission to the **e-Yantra Robotics Competition 2024-25**. Our project focuses on developing an autonomous swarm of holonomic drive robots capable of collaborative task execution, precision navigation, and coordinated multi-agent operations.
+This repository contains the complete source code and documentation  submission to the **e-Yantra Robotics Competition 2024-25**. Our project focuses on developing an autonomous swarm of holonomic drive robots capable of collaborative task execution, precision navigation, and coordinated multi-agent operations.
 
 ### What is e-Yantra?
 
