@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# ROS 2 build output (colcon workspaces)
+build/
+install/
+log/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
